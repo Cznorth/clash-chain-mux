@@ -1,0 +1,5 @@
+/target
+/dist
+/shot*.png
+.DS_Store
+Thumbs.db

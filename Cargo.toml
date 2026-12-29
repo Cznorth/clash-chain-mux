@@ -1,0 +1,19 @@
+[package]
+name = "clash-chain-mux"
+version = "0.1.0"
+edition = "2021"
+description = "把一堆 HTTP/SOCKS 代理映射成各自独立的本地端口，链路经过本机 Clash 中转"
+license = "MIT"
+repository = "https://github.com/Cznorth/clash-chain-mux"
+
+[dependencies]
+eframe = "0.35"
+egui = "0.35"
+tokio = { version = "1", features = ["rt-multi-thread", "net", "io-util", "time", "sync", "macros"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+opt-level = 2
+lto = "thin"
+strip = true
