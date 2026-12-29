@@ -100,4 +100,9 @@ cargo test live_ -- --ignored --nocapture --test-threads=1
 
 ## 许可
 
-本项目基于 [MIT License](LICENSE) 发布。
+本项目采用 [MIT + No Capture License (MITNC-1.1)](LICENSE)。
+
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+`NC` 指 **No Capture**，不是非商业许可。对非 Excluded Party 而言，商业使用、fork 和转售仍然允许。
+该许可属于源码可用许可，并非 OSI 开源许可。

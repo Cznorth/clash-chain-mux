@@ -3,7 +3,7 @@ name = "clash-chain-mux"
 version = "0.1.0"
 edition = "2021"
 description = "把一堆 HTTP/SOCKS 代理映射成各自独立的本地端口，链路经过本机 Clash 中转"
-license = "MIT"
+license-file = "LICENSE"
 repository = "https://github.com/Cznorth/clash-chain-mux"
 
 [dependencies]
